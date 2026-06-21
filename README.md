@@ -244,8 +244,8 @@ npm install && npm run dev
 The `/connect` route simulates Shopify's OAuth install screen. **Default = demo mode** (no real API calls).
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/shopify-dropshipping-agent-auth-demo.git
-cd shopify-dropshipping-agent-auth-demo
+git clone https://github.com/ETdropship/dropshipping-agent-demo.git
+cd dropshipping-agent-demo
 npm install
 npm run dev
 ```
@@ -278,4 +278,4 @@ docs/images/agents/       # Homepage screenshots for README
 
 MIT — see [LICENSE](LICENSE).
 
-> **Disclaimer:** Independent educational project. Not affiliated with Shopify or listed suppliers.
+> **Disclaimer:** Open-source educational project by [ETdropship](https://etdropship.com). Not affiliated with Shopify. Other suppliers are listed for comparison only.

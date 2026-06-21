@@ -1,7 +1,11 @@
 {
   "name": "shopify-dropshipping-agent-auth-demo",
   "version": "0.1.0",
-  "description": "Open-source Shopify OAuth demo and dropshipping agent comparison guide for Shopify merchants.",
+  "description": "Interactive guide and workflow demo: dropshipping agent systems with Shopify (by ETdropship).",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ETdropship/dropshipping-agent-demo.git"
+  },
   "private": true,
   "scripts": {
     "dev": "next dev",

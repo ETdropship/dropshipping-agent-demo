@@ -33,7 +33,7 @@ export function SiteHeader() {
             </Link>
           ))}
           <a
-            href="https://github.com"
+            href="https://github.com/ETdropship/dropshipping-agent-demo"
             target="_blank"
             rel="noopener noreferrer"
             className="ml-2 hidden rounded-lg bg-slate-900 px-3 py-2 text-sm font-medium text-white transition hover:bg-slate-700 sm:inline-block"
